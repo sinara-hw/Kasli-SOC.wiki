@@ -1,3 +1,9 @@
+# Kasli-SOC
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases](https://github.com/sinara-hw/Kasli-SOC/releases).
+
+## Overview
+
 Kasli-SOC is ZYnQ 7030 based controller, fully compatible with EEM peripherals.
 Board features:
 - XC7Z030-3FFG676I SoC
