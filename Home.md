@@ -11,3 +11,5 @@ Board features:
 - USB 2.0 connector (PS UART, PL UART, JTAG)
 - SDRAM only for PS
 - rest specification the same as Kasli
+
+![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
