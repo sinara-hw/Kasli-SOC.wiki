@@ -10,6 +10,6 @@ Board features:
 - RJ45 10/100/1000T Ethernet (the same as on ZC706)
 - USB 2.0 connector (PS UART, PL UART, JTAG)
 - SDRAM only for PS
-- rest specification the same as Kasli
+- rest specification the same as [Kasli v2](https://github.com/sinara-hw/Kasli/wiki)
 
 ![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
