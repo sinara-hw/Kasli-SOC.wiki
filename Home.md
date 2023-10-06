@@ -12,5 +12,14 @@ Board features:
 - FLASH memory is located on a removable micro-SD card
 - Two DIP switches toggle between booting from FLASH vs JTAG over USB
 
+## Comparison with Kasli v2
+
+|  |  Kasli v2 | Kasli-SOC |
+|Chipset |  XC7A100T | Zynq XC7Z030 |
+|7 Series PL Equivalent| Atrix 7 | Kintex 7 |
+|Logic Cells | 101,440 | 125,000|
+|# 36 kB block ram| 135| 755| 
+
+
 
 ![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
