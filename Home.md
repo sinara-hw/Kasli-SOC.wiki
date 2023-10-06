@@ -14,11 +14,16 @@ Board features:
 
 ## Comparison with Kasli v2
 
-|  |  Kasli v2 | Kasli-SOC |
-|Chipset |  XC7A100T | Zynq XC7Z030 |
-|7 Series PL Equivalent| Atrix 7 | Kintex 7 |
-|Logic Cells | 101,440 | 125,000|
-|# 36 kB block ram| 135| 755| 
+|            |  Kasli v2             | Kasli-SOC |
+|------------|-----------------------|--------------|
+|Chipset     |  XC7A100T             | Zynq XC7Z030 |
+|7 Series PL Equivalent| Atrix 7     | Kintex 7 |
+|Logic Cells | 101,440               | 125,000|
+|total block ram| 4.86 Mb            | 9.3Mb| 
+|DSP slices  | 240                   | 400 | 
+|uP| 0             |2 (*) |
+
+(*) Kasli-SOC has two hard-core microprocessors: ARM Cortex-A9 MPCore up to 1 GHz with NEON SIMD Engine and single+double FPU.
 
 
 
