@@ -4,12 +4,13 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases
 
 ## Overview
 
-Kasli-SOC is ZYnQ 7030 based controller, fully compatible with EEM peripherals.
+Kasli-SOC is an ARTIQ core device for EEM peripherals. It provides a superset of the features of [Kasli v2](https://github.com/sinara-hw/Kasli/wiki) with the following notable differences. 
 Board features:
-- XC7Z030-3FFG676I SoC
-- RJ45 10/100/1000T Ethernet (the same as on ZC706)
+- FPGA is a Xilinx XC7Z030 SoC
+- RJ45 10/100/1000T Ethernet 
 - USB 2.0 connector (PS UART, PL UART, JTAG)
-- SDRAM only for PS
-- rest specification the same as [Kasli v2](https://github.com/sinara-hw/Kasli/wiki)
+- FLASH memory is located on a removable micro-SD card
+- Two DIP switches toggle between booting from FLASH vs JTAG over USB
+
 
 ![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
