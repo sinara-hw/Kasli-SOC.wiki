@@ -9,7 +9,7 @@ There are two routes for booting Kasli-SoC: 1) booting from the micro-SD flash a
 
 ## Compiling 
 
-The M-Labs supplied README.md is outdated and provides little context for the steps. What follows fills in some gaps.  
+The M-Labs supplied README.md and scripts are rough around the edges and provide little context for the prescribed steps. What follows fills in some gaps.  
 
 * Pull from https://git.m-labs.hk/M-Labs/artiq-zynq and checkout release-7.
 * ```$ nix develop``` 
