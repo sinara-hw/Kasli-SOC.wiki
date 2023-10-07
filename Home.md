@@ -2,6 +2,9 @@
 
 Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases](https://github.com/sinara-hw/Kasli-SOC/releases).
 
+* M-Labs port of ARTIQ to Kasli-SOC (link)
+* Tips on compiling and flashing Kasli-SOC [link](compiling and flashing)
+
 ## Overview
 
 Kasli-SOC is an ARTIQ core device for EEM peripherals. It provides a superset of the features of [Kasli v2](https://github.com/sinara-hw/Kasli/wiki) with the following notable differences. 
