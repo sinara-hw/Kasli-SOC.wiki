@@ -2,8 +2,8 @@
 
 Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases](https://github.com/sinara-hw/Kasli-SOC/releases).
 
-* M-Labs port of ARTIQ to Kasli-SOC (link)
-* Tips on compiling and flashing Kasli-SOC [link](compiling and flashing)
+* M-Labs port of ARTIQ to Kasli-SOC ([link](https://git.m-labs.hk/M-Labs/artiq-zynq/src/branch/release-7))
+* Tips on compiling and flashing Kasli-SOC ([link](https://github.com/sinara-hw/Kasli-SOC/wiki/compiling-and-flashing))
 
 ## Overview
 
