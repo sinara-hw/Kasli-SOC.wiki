@@ -10,11 +10,10 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases
 Kasli-SOC is an ARTIQ core device for EEM peripherals. It provides a superset of the features of [Kasli v2](https://github.com/sinara-hw/Kasli/wiki) with the following notable differences. 
 Board features:
 - FPGA is a Xilinx XC7Z030 SoC
-- RJ45 10/100/1000T Ethernet -- this is the default network interface 
+- RJ45 10/100/1000T Ethernet -- this is the default network interface for master (Kasli defaults to SFP0)
 - USB 2.0 connector (PS UART, PL UART, JTAG)
 - FLASH memory is located on a removable micro-SD card
 - Two DIP switches toggle between booting from FLASH vs JTAG over USB
-- Four SFP routed to Kintex 7 GTX transceivers ([not yet supported](https://github.com/m-labs/artiq/issues/2247) by ARTIQ)
 
 ## Comparison with Kasli v2
 
