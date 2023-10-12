@@ -36,7 +36,7 @@ Set the DIP switches on Kasli-SOC.
 Following is what success looks like.
 * The "FPGA DONE" LED on the PCB should be illuminated.
 * The board responds to ping on the ETH port.
-* The following should be observed on the UART (```/dev/ttyUSB1```) and ```artiq_coremgmt```. 
+* The following should be observed from ```artiq_coremgmt```. 
 
 ```
 $ artiq_coremgmt -D 192.168.1.45 log
@@ -53,4 +53,66 @@ $ artiq_coremgmt -D 192.168.1.45 log
 [ 	6.859480s]  INFO(runtime::comms): network addresses: MAC=fc-0f-e7-07-7b-df IPv4=192.168.1.45 IPv6-LL=fe80::fe0f:e7ff:fe07:7bdf IPv6: no configured address
 [	10.878082s]  INFO(libboard_zynq::eth): eth: got Link { speed: S1000, duplex: Full }
 [   337.786970s]  INFO(runtime::mgmt): received connection
+```
+
+* The following is observed from the second (of four) USB interfaces presented by Kasli-SOC. 
+```
+
+
+                     __________   __
+                    / ___/__  /  / /
+                    \__ \  / /  / /
+                   ___/ / / /__/ /___
+                  /____/ /____/_____/
+
+                 (C) 2020-2022 M-Labs
+
+[     0.019989s]  INFO(szl): Simple Zynq Loader starting...
+[     0.025196s] DEBUG(libboard_zynq::clocks::source): Set ARM_PLL to 2000000000 Hz
+[     0.007039s] DEBUG(libboard_zynq::clocks::source): Set IO_PLL to 1000000000 Hz
+[     0.016259s] DEBUG(libboard_zynq::clocks::source): Set DDR_PLL to 1066666666 Hz
+[     0.023609s] DEBUG(libboard_zynq::ddr): DDR 3x/2x clocks: 533333328/355555552
+[     0.030777s] DEBUG(libboard_zynq::ddr): DDR DCI clock: 10062892 Hz (divisors=2*53)
+[     0.042001s] DEBUG(libboard_zynq::sdio): Reset SDIO!
+[     0.046948s] DEBUG(libboard_zynq::sdio): Changing clock frequency to 400000
+[     0.053895s]  INFO(szl): Card inserted. Mounting file system.
+[     0.196689s] DEBUG(libboard_zynq::sdio): Changing clock frequency to 25000000
+[     0.203822s] DEBUG(libboard_zynq::sdio::sd_card): Getting bus width
+[     0.212276s] DEBUG(libboard_zynq::sdio::sd_card): 4 bit support
+[     0.218178s] DEBUG(libboard_zynq::sdio::sd_card): Changing bus width
+[     0.226001s] DEBUG(libboard_zynq::sdio): Set block size to 512
+[     0.235962s] DEBUG(libconfig::sd_reader): Partition ID: C
+[     0.242143s]  INFO(szl::netboot): Preparing network for netboot
+[     0.253244s]  INFO(libboard_zynq::i2c): PCA9548 detected
+[     0.287910s]  INFO(szl::netboot): Network addresses: MAC=fc-0f-e7-07-6b-8c IPv4=192.168.1.44 
+[     0.296462s] DEBUG(libboard_zynq::eth): Eth TX clock for 125000000: 999999990 / 1 / 8 = 124999998
+[     0.306435s]  INFO(szl::netboot): Waiting for connections...
+[     5.028276s]  INFO(szl::netboot): Received firmware load command
+[     5.122318s]  INFO(szl::netboot): Firmware successfully downloaded
+[     5.130141s]  INFO(szl::netboot): Gateware not loaded via netboot
+[     5.136214s]  INFO(szl::netboot): Attempting to load from SD card
+[     5.144613s] DEBUG(libconfig::bootgen): Partition header pointer = C80
+[     5.151340s] DEBUG(libconfig::bootgen): Unencrypted length = B9204
+[     5.157497s] DEBUG(libconfig::bootgen): Partition start address: B5D0
+[     5.682625s] DEBUG(libboard_zynq::devc): Invalidate DCache for bitstream buffer
+[     5.695977s] DEBUG(libboard_zynq::devc): Init preload FPGA
+[     5.701447s] DEBUG(libboard_zynq::devc): Toggling PROG_B
+[     5.730605s] DEBUG(libboard_zynq::devc): Waiting for done
+[     5.735986s] DEBUG(libboard_zynq::devc): Init postload FPGA
+[     5.741540s]  INFO(szl::netboot): Received boot command
+[     5.746783s]  INFO(szl): Preparing for runtime execution
+[     5.752420s]  INFO(szl): executing payload
+[     0.000067s]  INFO(runtime): NAR3/Zynq7000 starting...
+[     0.005236s]  INFO(runtime): gateware ident: demo
+[     0.015113s]  INFO(libboard_zynq::i2c): PCA9548 detected
+[     0.175195s]  WARN(runtime::rtio_clocking): error reading configuration. Falling back to default.
+[     0.184052s]  WARN(runtime::rtio_clocking): Using default configuration - internal 125MHz RTIO clock.
+[     0.193252s]  INFO(runtime::rtio_clocking): using internal 125MHz RTIO clock
+[     0.583984s]  INFO(libboard_artiq::si5324): waiting for Si5324 lock...
+[     7.254198s]  INFO(libboard_artiq::si5324):   ...locked
+[     7.260986s]  INFO(runtime::rtio_clocking): RTIO PLL locked
+[     7.271746s]  INFO(libboard_zynq::i2c): PCA9548 detected
+[     7.307111s]  INFO(runtime::comms): network addresses: MAC=fc-0f-e7-07-6b-8c IPv4=192.168.1.44 IPv6-LL=fe80::fe0f:e7ff:fe07:6b8c IPv6: no configured address
+[    11.325080s]  INFO(libboard_zynq::eth): eth: got Link { speed: S1000, duplex: Full }
+
 ```
