@@ -14,6 +14,9 @@ Board features:
 - USB 2.0 connector (PS UART, PL UART, JTAG)
 - FLASH memory is located on a removable micro-SD card
 - Two DIP switches toggle between booting from FLASH vs JTAG over USB
+- Two jumpers
+    - PS_POR_B must be set for [POR reset](https://github.com/m-labs/artiq/issues/2250) via the FTDI USB-JTAG chip 
+    - PS_SRST_B -- unknown function
 
 ## Comparison with Kasli v2
 
