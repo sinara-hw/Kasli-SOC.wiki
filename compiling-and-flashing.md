@@ -21,6 +21,8 @@ The M-Labs supplied README.md and scripts are rough around the edges and provide
 
 This approach relies on openocd to install the szl boot loader onto the ARM uP using JTAG-over-USB, then top.bin and firmware.bin are transmitted to Kasli-SOC over Ethernet using artiq_netboot. Set the DIP switches on Kasli-SOC. There's a script that does this in the M-Labs repository called ```local_run.sh```. It has some trivial path-related bugs that are easy to fix. 
 
+Between successive calls to ```local_run.sh``` the board must be reset using POR reset. See [Issue #2250](https://github.com/m-labs/artiq/issues/2250). Note that this requires setting the [PS_POR_B jumper](https://github.com/sinara-hw/Kasli-SOC/wiki/).
+
 ## Booting from micro-SD
 
 This requires two files to be installed at the root of a FAT32-formatted micro-SD card.  
