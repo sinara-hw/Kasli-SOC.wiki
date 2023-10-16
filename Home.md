@@ -35,6 +35,6 @@ Board features:
 
 ![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
 
-## Errata
+## ARTIQ Support Status
 * Note that the ARTIQ support [does not support](https://github.com/m-labs/artiq/issues/2245) LED LD2.  
 * Note that ARTIQ [does not support](https://github.com/m-labs/artiq/issues/2247) Ethernet over SFP. 
