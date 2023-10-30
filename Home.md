@@ -37,5 +37,5 @@ Board features:
 
 ## ARTIQ Support Status
 * ARTIQ support for this board is excellent as of 10/2023. Note that ARTIQ support is [not yet merged](https://github.com/m-labs/artiq/issues/2258) for this board.
-* Note that the ARTIQ support [does not support](https://github.com/m-labs/artiq/issues/2245) LED LD2.  
+* Note that the ARTIQ support does not support LED LD2 ([link](https://github.com/m-labs/artiq/issues/2245))([link](https://github.com/m-labs/artiq/pull/2262#issuecomment-1784595538)).  
 * Note that ARTIQ [does not support](https://github.com/m-labs/artiq/issues/2247) Ethernet over SFP. 
