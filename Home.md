@@ -2,7 +2,7 @@
 
 Design files (schematics, PCB layouts, BOMs) can be found at [Kasli-SOC/releases](https://github.com/sinara-hw/Kasli-SOC/releases).
 
-* M-Labs port of ARTIQ to Kasli-SOC ([link](https://git.m-labs.hk/M-Labs/artiq-zynq/src/branch/release-7))
+* M-Labs port of ARTIQ to Kasli-SOC ([link](https://git.m-labs.hk/M-Labs/artiq-zynq))
 * Tips on compiling and flashing Kasli-SOC ([link](https://github.com/sinara-hw/Kasli-SOC/wiki/compiling-and-flashing))
 
 ## Overview
@@ -36,6 +36,8 @@ Board features:
 ![](https://m-labs.hk/images/origin/kasli-soc.jpg?h=289ee001bc2cf1d795da6238826360f9ce4c6ef39da0c114857bd518730ec225)
 
 ## ARTIQ Support Status
-* ARTIQ support for this board is excellent as of 10/2023. Note that ARTIQ support is [not yet merged](https://github.com/m-labs/artiq/issues/2258) for this board.
+* ARTIQ support for this board is excellent as of 1/2025  ([link](https://m-labs.hk/artiq/manual/building_developing.html)).
+* Note that ARTIQ support is [not yet merged](https://github.com/m-labs/artiq/issues/2258) for this board. So the build and flashing steps differ from Kasli. 
 * Note that the ARTIQ support does not support LED LD2 ([link](https://github.com/m-labs/artiq/issues/2245))([link](https://github.com/m-labs/artiq/pull/2262#issuecomment-1784595538)).  
 * Note that ARTIQ [does not support](https://github.com/m-labs/artiq/issues/2247) Ethernet over SFP. 
+* The micro-SD FLASH card is required even if you boot via USB+Ethernet as that's where configuration information is stored (eg IP address). 
