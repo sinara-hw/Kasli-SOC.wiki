@@ -1,7 +1,7 @@
 As of 1/2025 support for building gateware, compiling firmware and flashing Kasli-SOC [is not merged with ARTIQ master](https://github.com/m-labs/artiq/issues/2247#issuecomment-1758845753). What follows is context and some tips for these operations.
 
 Three files are required to boot Kasli-SoC.
-- szl.elf-- A bootloader supplied by the M-Labs [nix script](https://git.m-labs.hk/M-Labs/artiq-zynq/src/commit/00c5ee01b02a7719f5b4047aed15c34ae0acd56c/flake.nix#L308). (Britton can't track down it's origin.)
+- szl.elf -- an open-source bootloader for Zynq [written by M-Labs](https://git.m-labs.hk/M-Labs/zynq-rs/src/branch/master/szl), used in ARTIQ in place of Xilinx’s FSBL.
 - runtime.bin -- This is user-defined firmware that runs on one of the hardcore ARM uP.
 - top.bin -- This is user-defined gateware that runs on the FPGA. 
 
